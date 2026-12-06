@@ -1,8 +1,16 @@
-# :earth_americas: GDP dashboard template
+# :earth_americas: GDP dashboard
 
-A simple Streamlit app showing the GDP of different countries in the world.
+A Streamlit app for exploring GDP data from the [World Bank Open Data](https://data.worldbank.org/) website — pick countries and years, see GDP over time, and compare growth at a glance.
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+
+## What it does
+
+- World Bank GDP data, 1960–2022, from a local CSV — no API key needed
+- Year-range slider and country multi-select
+- Line chart of GDP over time, coloured by country
+- Per-country metrics: GDP in the selected year and growth vs. the start year
+- Runs anywhere: plain Python, Docker, or Docker Compose, with a health check
 
 ### How to run it on your own machine
 
@@ -51,3 +59,7 @@ SKIP_VENV=1 ./serve.sh   # 가상환경 없이 현재 Python 사용
 
 현재 앱은 비밀값(API 키 등)이 필요하지 않습니다. 추후 필요해지면 저장소에 커밋하지 말고
 환경 변수나 `.env` 파일(`.gitignore`/`.dockerignore`에 포함됨)로 주입하세요.
+
+## About the builder
+
+Yoomin Kim builds and ships AI tools end to end — from data apps like this one to a deployed multi-model assistant (Flask, Render, Supabase, GitHub Actions) that works across ChatGPT, Claude, and Gemini, and automates publishing to Naver Blog and Threads. A teacher building edtech tools that put AI to work in real classrooms.
