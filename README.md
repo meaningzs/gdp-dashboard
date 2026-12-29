@@ -26,6 +26,14 @@ A Streamlit app for exploring GDP data from the [World Bank Open Data](https://d
    $ streamlit run streamlit_app.py
    ```
 
+## 수업용 페이지: 해외 진로 & 창업 시장 탐색기
+
+`pages/1_해외진로_창업시장_탐색기.py` — 기술·가정 수업(진로와 생애 설계, 창업과 기업가정신)용 인터랙티브 페이지입니다. 앱 실행 후 왼쪽 사이드바에서 선택합니다.
+
+- **① 해외 진로:** 관심 나라(최대 4개)의 GDP, 세계 순위, 최근 10년 성장률을 비교하고, 언어·문화·희망 직업 점수를 더해 종합 순위와 진로 탐색 카드(txt)를 만듭니다.
+- **② 창업 시장 크기:** 창업 아이템의 시장을 TAM → SAM → SOM 비율로 좁혀 나라별 예상 매출(달러·원화)을 비교하고 시장성 분석 카드(txt)를 내려받습니다.
+- **📘 개념 도움말:** GDP의 뜻과 명목 GDP 자료의 한계, TAM/SAM/SOM, 토론 질문.
+
 ## 서버 운영
 
 Streamlit 앱(`streamlit_app.py`)이며 기본 포트는 **8501** 입니다. 헬스체크 엔드포인트: `GET /_stcore/health` → `ok`.
