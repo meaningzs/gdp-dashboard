@@ -2,7 +2,7 @@
 
 A Streamlit app for exploring GDP data from the [World Bank Open Data](https://data.worldbank.org/) website — pick countries and years, see GDP over time, and compare growth at a glance.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-career-explorer.streamlit.app/)
 
 ## What it does
 
